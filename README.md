@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou Lucas Coelho 👋
 
-<!--
-**Dlsbox/Dlsbox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & AI Product Builder na DLSBox Ltd**
 
-Here are some ideas to get you started:
+Desenvolvo produtos SaaS, aplicações web com IA e soluções digitais práticas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Reino Unido
+
+---
+
+# Hi, I'm Lucas Coelho 👋
+
+**Founder & AI Product Builder at DLSBox Ltd**
+
+I build SaaS products, AI-powered web applications, and practical digital solutions.
+
+📍 United Kingdom
