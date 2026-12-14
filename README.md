@@ -53,7 +53,7 @@ A financial management project focused on account management, transaction tracki
 
 The official website and digital product ecosystem of DLSBox Ltd.
 
-🌐 [Visit DLSBox](https://dlsbox.com)
+🌐 [Visit DLSBox](https://www.dlsbox.com)
 
 ## Technical Skills
 
@@ -98,7 +98,7 @@ My objective is to combine practical software development experience with formal
 ## Connect with Me
 
 - [LinkedIn](https://www.linkedin.com/in/lucas-coelho-6139b7362)
-- [Company Website](https://dlsbox.com)
+- [Company Website](https://www.dlsbox.com)
 - [DLSLogos](https://logos.dlsbox.com)
 - [GitHub](https://github.com/Dlsbox)
 
